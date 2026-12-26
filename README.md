@@ -1,6 +1,6 @@
 # Media Downloader
 
-A Mac app for saving video and audio from YouTube, Vimeo, TikTok, SoundCloud, Bandcamp and many other sites. Paste a link, pick a download type, press Download.
+A Mac app for saving video and audio from YouTube, Vimeo, TikTok, SoundCloud, Bandcamp and many other sites.
 
 This is a personal project written in Python. It uses [yt-dlp](https://github.com/yt-dlp/yt-dlp) to do the downloading.
 
