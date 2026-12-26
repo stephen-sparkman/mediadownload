@@ -62,16 +62,11 @@ Older versions are in the [#Version History](%23Version%20History) folder.
 
 | Version | What changed |
 |---|---|
-| [1.2.4](mediadownloader-v1.2.4.zip) | A Mac app you can double-click, with its own icon and everything built in |
-| [1.2.3](%23Version%20History/mediadownloader-v1.2.3.zip) | A message when a download hits 100% but the file is still being saved |
-| [1.2.2](%23Version%20History/mediadownloader-v1.2.2.zip) | Fixed "Please enter a URL!" showing up with a link already in the box |
+| [1.2.4](mediadownloader-v1.2.4.zip) | Current |
+| [1.2.3](%23Version%20History/mediadownloader-v1.2.3.zip) | Warning message for big downloads that reach 100% |
+| [1.2.2](%23Version%20History/mediadownloader-v1.2.2.zip) | Fixed URL issue after conversion |
 | [1.2.1](%23Version%20History/mediadownloader-v1.2.1.zip) | Split one 2,177-line script into separate files |
-| [1.2.0](%23Version%20History/mediadownloader-v1.2.0.py) | The starting point for this repository, with all four tabs |
-
-## What's next
-
-- A notification when a long download finishes
-- A phone version that sends links to your Mac
+| [1.2.0](%23Version%20History/mediadownloader-v1.2.0.py) | Webscraping project turned to Mac app |
 
 ## Problems?
 
